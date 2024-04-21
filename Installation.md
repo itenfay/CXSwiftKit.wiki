@@ -25,4 +25,4 @@ pod 'CXSwiftKit/KingfisherWrapper'
 pod 'CXSwiftKit/SDWebImageWrapper'
 ```
 
-This will add the `CXSwiftKit` core to your project. `CXSwiftKit` provides the utilities and rich extensions of Swift language.
+This will add the `CXSwiftKit` core to your project.
