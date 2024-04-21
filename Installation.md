@@ -10,4 +10,19 @@ pod 'CXSwiftKit'
 pod 'CXSwiftKit', '~> 2.0.6'
 ```
 
+* ApplePay
+```
+pod 'CXSwiftKit/ApplePay'
+```
+
+* KingfisherWrapper
+```
+pod 'CXSwiftKit/KingfisherWrapper'
+```
+
+* SDWebImageWrapper
+```
+pod 'CXSwiftKit/SDWebImageWrapper'
+```
+
 This will add the `CXSwiftKit` core to your project. `CXSwiftKit` provides the utilities and rich extensions of Swift language.
